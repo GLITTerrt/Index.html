@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitters by Princess | Food Creator & Media Kit</title>
+    <link href="http://fonts.googleapis.com/css2?family=poppins:wght@300; 400; 600; 700&display=swap" rel="stylesheet">
+      
+
+    <style>
+        *m{margin: 0;padding: 0;box-sizing: border-box;}
+
+        body{
+            font-family: 'Poppins',sans-serif;
+            background: #fff7f2;
+            color: #2a2a2a;
+            line-height: 1.7;
+        }
+        :root{
+            --gold: #d4af37;
+            --peach: #ff9f68;
+            --dark: #1f1f1f;
+            --light:#ffffff;
+        }
+        /* Header */
+        header{
+            background: linear-gradient(135deg,#ff9f68,#d4af37);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+        header h1{font-size: 3.2rem;font-weight: 700;}
+        header p{margin: 15px 0;font-size: 1.2rem;}
+
+        .btn{
+            display: inline-block;
+            background: #1f1f1f;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover{background: #000;}
+
+        /*Nav*/
+        nav{
+            background: white;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        nav a{
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        nav a:hover{color:var(--peach)}
+
+        /* Sections*/
+        section{
+            padding: 80px 20px;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        h2{
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: (var--dark);
+        }
+        /* About */
+        .about{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img{
+            width: 100%;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* Grid cards */
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .card{
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover{transform:translate(Y(-8px))}
+
+        .card img{
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .card .content{
+            padding: 20px;
+            text-align: center;
+        }
+        /* social */
+        .social{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social a{
+            background: var(--dark);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        /*media kit*/
+        .stats{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(200px, 1fr));
+            gap: 25px;
+            text-align: center;
+        }
+
+        .stats{
+            background: white;
+            padding: 30px 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px rgba(0,0,0,0.08);
+        }
+
+        .stats h3{font-size: 2rem;color: var(--peach);}
+
+        /*menu*/
+        .menu list{
+            max-width: 700px;
+            margin: auto;
+        }
+        .menu-item{
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        /*contact*/
+        .contact{
+            text-align: center;
+        }
+
+        .contact p{margin: 10px 0;}
+
+        /* footer*/
+        footer{
+            background: #1f1f1f;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+
+        footer soan{color: var(--gold);}
+
+        /* mobile */
+        @media(max-width:600px){
+            header h1{font-size: 2.3rem;}
+            h2{font-size: 2rem;}
+        }
+    </style>
+</head>
+<body>
+    <!--HERO-->
+    <header>
+        <h1>&#128525;Glitters by Princess U+1FAC6</h1>
+        <p>Luxury Food Content . Recipes . Brand Collaborations</p>
+        <a href="#contact" class="btn">Work With Me</a>
+    </header>
+
+    <!--NAV-->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#videos">Videos</a>
+        <a href="mediakit">Media Kit</a>
+        <a href="menu">Menu</a>
+        <a href="contact">Contact</a>
+    </nav>
+
+    <!--ABOUT-->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about">
+            <div>
+                <p>
+                    Hi, I am Princess - founder 0f <strong>Glitters</strong>. I create luxury food content,
+                    viral cooking videos and signature recipes for modern brands and food lovers.
+                    My passion is turning simple meals into premium experiences.
+                </p>
+                <p style="margin-top: 15px;">
+                   Nigeria |  Worldwide Deals
+                </p>
+            </div>
+
+            <img src="images/sample.png">
+
+        </div>
+    </section>
+
+    <!--RECIPES-->
+    <section id="recipes">
+        <h2>Signature Recipes</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="images/1d5904cea18f9b09bad7b35f6b552597.jpg">
+                <div class="content"><h3>Premium Exclusive</h3></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/0ca61ec86308ccde4dc3453dab4595d7.jpg">
+            <div class="content"><h3>Taste Of The Rare</h3></div>
+        </div>
+          
+        <div class="card">
+            <img src="images/0ba8d4b60b84e7a576c68e2a2543384d.jpg">
+            <div class="content"><h3>Luxury In Every Taste</h3></div>
+        </div>
+    </section>
+
+    <!--VIDEOS-->
+    <section id="videos">
+        <h2>Food Videos</h2>
+
+        <p style="text-align: center; max-width: 700; margin: auto;">
+             Viral Tiktok & short cooking videos.
+            </p>
+
+            <div class="social">
+                <a href="#">TikTok</a>
+            </div>
+    </section>
+
+    <!--MEDIA KIT-->
+    <section id="mediakit">
+        <h2>Media Kit</h2>
+
+        <div class="stats">
+            <div class="stats">
+                <h3>50k</h3>
+                <p>Followers</p>
+            </div>
+        
+        <div class="stat">
+            <h3>3M</h3>
+            <p>Viewers</p>
+        </div>
+
+        <div class="stat">
+            <h3>100</h3>
+            <p>Brand Deals</p>
+        </div>
+        <div class="stat">
+            <h3>95%</h3>
+            <P>Engagement</P>
+        </div>
+
+        </div>
+
+        <p style="text-align: center;margin-top: 25px;">
+
+            Available for collaborations and promotions.
+        </p>
+    </section>
+    
+
+    <!--MENU-->
+    <section id="menu">
+        <h2>Glitters Menu</h2>
+
+        <div class="menu-item">
+            <span>Signature chicken breast</span>
+            <b>#15,000</b>
+        </div>
+
+        <div class="menu-item">
+            <span>Veg burger</span>
+            <b>#20,000</b>
+        </div>
+
+        <div class="menu-item">
+            <span>Pasta Deluxe</span>
+            <b>#18,000</b>
+        </div>
+        
+        <div class="menu-item">
+      <span>Alluring salad</span>
+      <b>₦25,000</b>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact & Booking</h2>
+
+  <div class="contact">
+
+    <p>📧 akpangodsfavour36@gmail.com</p>
+    <p>📞 09021619942</p>
+
+    <div class="social">
+         <a href="https://www.tiktok.com/@glitters220?_r=1&_t=ZS-93xtSSlO7FY" target="_blank">TikTok</a>
+      <a href="https://wa.me/2349021619942" target="_blank">WhatsApp</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>Glitters by Princess</span></p>
+</footer>
+
+</body>
+</html>
+
+
+
+    
